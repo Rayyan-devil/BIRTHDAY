@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WishHub — Birthday, Sorry & Achievement Wishes</title>
+<meta name="description" content="Professional wish pages with music, confetti and shareable personal links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<nav>
+  <a class="logo" href="index.html">Wish<b>Hub</b></a>
+  <div class="navbtns">
+    <a class="pill" href="birthday.html">🎂 Birthday</a>
+    <a class="pill" href="sorry.html">✉️ Sorry</a>
+    <a class="pill" href="achievement.html">🚀 Achievement</a>
+    <button class="pill" id="themeBtn">Light mode</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">✦ WishHub</div>
+  <h1>Make<br><span class="out">Their</span> <span class="org">Day</span></h1>
+  <p class="sub">Pick an occasion, add a name and a message, and send a personal link with music and confetti.</p>
+  <div class="grid" style="margin-top:48px;max-width:1000px">
+    <a class="card" href="birthday.html"><div class="ic">🎂</div><h3>Birthday Wish</h3><p>Cake, song, countdown and a personal birthday link.</p></a>
+    <a class="card" href="sorry.html"><div class="ic">✉️</div><h3>Formal Apology</h3><p>A sorry they cannot refuse — the No button runs away.</p></a>
+    <a class="card" href="achievement.html"><div class="ic">🚀</div><h3>Milestone Achieved</h3><p>Celebrate a win, a promotion, a graduation, anything big.</p></a>
+  </div>
+</header>
+
+<footer><span>Made with ❤️ for a special day</span><span id="footName">WishHub</span></footer>
+<div class="musicbar" id="musicBar">
+  <div class="eq"><i></i><i></i><i></i><i></i></div>
+  <span id="trackName">Birthday song</span>
+  <button id="playBtn" aria-label="Play or pause music">▶</button>
+</div>
+<input type="file" id="songFile" accept="audio/*" hidden>
+<script src="js/confetti.js"></script>
+<script src="js/music.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

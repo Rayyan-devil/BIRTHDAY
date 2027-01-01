@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Congratulations — Milestone Achieved</title>
+<meta name="description" content="Celebrate a big achievement with confetti and a personal link.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<nav>
+  <a class="logo" href="index.html">Wish<b>Hub</b></a>
+  <div class="navbtns">
+    <a class="pill" href="birthday.html">🎂 Birthday</a>
+    <a class="pill" href="sorry.html">✉️ Sorry</a>
+    <a class="pill" href="achievement.html">🚀 Achievement</a>
+    <button class="pill" id="themeBtn">Light mode</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">✦ Milestone achieved</div>
+  <h1>You<br><span class="out">Did</span> <span class="org">It</span></h1>
+  <div class="name-line" id="heroName">champion</div>
+  <p class="sub" id="heroMsg">Hard work, patience and belief — it all paid off. This win is only the beginning.</p>
+  <div class="cta">
+    <button class="big" id="celebrateBtn">🎉 Celebrate</button>
+    <button class="ghost" id="shareBtn">Share this wish</button>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>100%</b><span>Effort</span></div>
+    <div class="stat"><b>1</b><span>Big win</span></div>
+    <div class="stat"><b>∞</b><span>Next goals</span></div>
+  </div>
+</header>
+<div class="marquee"><div id="mq" data-words="Congratulations ✦ You Did It ✦ Keep Going ✦ Champion ✦ "></div></div>
+<section class="center reveal">
+  <img class="photo" id="photo" alt="">
+  <div class="cake">🏆</div>
+  <h2>Proud of you</h2>
+  <p class="wishmsg" id="wishMsg">May this success open doors you have not even imagined yet. Congratulations!</p>
+</section>
+
+<section id="make" class="reveal">
+  <div class="kicker">✦ Create yours</div>
+  <h2>Make a wish link</h2>
+  <p class="lead">Fill this in and get a personal link for the birthday person. Send it on WhatsApp — name, message, photo and date travel inside the link. No account, no database.</p>
+  <form id="maker">
+    <div class="row">
+      <div><label>Person's name<input id="fName" placeholder="e.g. Ahmed" required></label></div>
+      <div><label>Birthday date<input id="fDate" type="date"></label></div>
+    </div>
+    <div><label>Your message<textarea id="fMsg" rows="3" placeholder="Write something from the heart..."></textarea></label></div>
+    <div><label>Photo URL (optional)<input id="fPhoto" placeholder="https://..."></label></div>
+    <button class="big" type="submit" style="justify-self:start">Generate new link ✨</button>
+    <div class="linkbox" id="linkBox">
+      <input id="outLink" readonly>
+      <button type="button" class="pill solid" id="copyBtn">Copy</button>
+    </div>
+  </form>
+</section>
+
+<footer><span>Made with ❤️ for a special day</span><span id="footName">Congratulations</span></footer>
+<div class="musicbar" id="musicBar">
+  <div class="eq"><i></i><i></i><i></i><i></i></div>
+  <span id="trackName">Birthday song</span>
+  <button id="playBtn" aria-label="Play or pause music">▶</button>
+</div>
+<input type="file" id="songFile" accept="audio/*" hidden>
+<script src="js/confetti.js"></script>
+<script src="js/music.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

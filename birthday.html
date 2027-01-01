@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday — A Day Made For You</title>
+<meta name="description" content="A professional birthday wish with background song, confetti and a shareable personal link.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<nav>
+  <a class="logo" href="index.html">Wish<b>Hub</b></a>
+  <div class="navbtns">
+    <a class="pill" href="birthday.html">🎂 Birthday</a>
+    <a class="pill" href="sorry.html">✉️ Sorry</a>
+    <a class="pill" href="achievement.html">🚀 Achievement</a>
+    <button class="pill" id="themeBtn">Light mode</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">✦ Today is not an ordinary day</div>
+  <h1>Happy<br><span class="out">Birth</span><span class="org">day</span></h1>
+  <div class="name-line" id="heroName">to someone special</div>
+  <p class="sub" id="heroMsg">Another year of you — and the world is better for it. Press play, make a wish, and let the celebration begin.</p>
+  <div class="cta">
+    <button class="big" id="celebrateBtn">🎉 Start the celebration</button>
+    <a class="ghost" href="#wish">Read your wish ↓</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="statAge">365</b><span>Days of awesome</span></div>
+    <div class="stat"><b>∞</b><span>Reasons to smile</span></div>
+    <div class="stat"><b>1</b><span>Very special person</span></div>
+    <div class="stat"><b>100%</b><span>Cake deserved</span></div>
+  </div>
+</header>
+<div class="marquee"><div id="mq" data-words="Happy Birthday ✦ Make a Wish ✦ Eat Cake ✦ Shine Bright ✦ "></div></div>
+<section id="wish" class="center reveal">
+  <img class="photo" id="photo" alt="Birthday star">
+  <div class="cake">🎂</div>
+  <h2>Make a wish</h2>
+  <p class="wishmsg" id="wishMsg">May your year be filled with health, success, laughter and people who celebrate you the way you deserve. Happy Birthday!</p>
+  <div class="cta" style="justify-content:center">
+    <button class="big" onclick="burst();balloons()">🎊 Confetti rain</button>
+    <button class="ghost" id="shareBtn">Share this wish</button>
+  </div>
+</section>
+<section class="reveal">
+  <div class="kicker">✦ Why today matters</div>
+  <h2>One day.<br>All about you.</h2>
+  <p class="lead">A birthday is a personal new year — a checkpoint for gratitude, a launchpad for everything next.</p>
+  <div class="grid">
+    <div class="card"><div class="ic">🌟</div><h3>Shine brighter</h3><p>Every year adds a chapter. This one is yours to write boldly, in capital letters.</p></div>
+    <div class="card"><div class="ic">🎁</div><h3>Receive well</h3><p>Today, let people celebrate you. Accept every wish, every slice, every hug.</p></div>
+    <div class="card"><div class="ic">🚀</div><h3>Level up</h3><p>New age, new goals, same unstoppable you. The best is genuinely yet to come.</p></div>
+    <div class="card"><div class="ic">❤️</div><h3>Stay grateful</h3><p>For the people, the lessons and the laughter that carried you to this day.</p></div>
+  </div>
+</section>
+<section class="reveal center">
+  <div class="kicker">✦ Next birthday countdown</div>
+  <div class="count" id="countdown">—</div>
+  <p class="lead" style="margin:16px auto 0">Until we get to do this all over again.</p>
+</section>
+
+<section id="make" class="reveal">
+  <div class="kicker">✦ Create yours</div>
+  <h2>Make a wish link</h2>
+  <p class="lead">Fill this in and get a personal link for the birthday person. Send it on WhatsApp — name, message, photo and date travel inside the link. No account, no database.</p>
+  <form id="maker">
+    <div class="row">
+      <div><label>Person's name<input id="fName" placeholder="e.g. Ahmed" required></label></div>
+      <div><label>Birthday date<input id="fDate" type="date"></label></div>
+    </div>
+    <div><label>Your message<textarea id="fMsg" rows="3" placeholder="Write something from the heart..."></textarea></label></div>
+    <div><label>Photo URL (optional)<input id="fPhoto" placeholder="https://..."></label></div>
+    <button class="big" type="submit" style="justify-self:start">Generate new link ✨</button>
+    <div class="linkbox" id="linkBox">
+      <input id="outLink" readonly>
+      <button type="button" class="pill solid" id="copyBtn">Copy</button>
+    </div>
+  </form>
+</section>
+
+<footer><span>Made with ❤️ for a special day</span><span id="footName">Happy Birthday</span></footer>
+<div class="musicbar" id="musicBar">
+  <div class="eq"><i></i><i></i><i></i><i></i></div>
+  <span id="trackName">Birthday song</span>
+  <button id="playBtn" aria-label="Play or pause music">▶</button>
+</div>
+<input type="file" id="songFile" accept="audio/*" hidden>
+<script src="js/confetti.js"></script>
+<script src="js/music.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

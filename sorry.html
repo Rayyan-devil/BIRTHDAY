@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry — Please Forgive Me</title>
+<meta name="description" content="A personal apology page with a runaway No button.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<nav>
+  <a class="logo" href="index.html">Wish<b>Hub</b></a>
+  <div class="navbtns">
+    <a class="pill" href="birthday.html">🎂 Birthday</a>
+    <a class="pill" href="sorry.html">✉️ Sorry</a>
+    <a class="pill" href="achievement.html">🚀 Achievement</a>
+    <button class="pill" id="themeBtn">Light mode</button>
+  </div>
+</nav>
+
+<header class="hero center" style="align-items:center;text-align:center">
+  <div class="kicker">✦ From the heart</div>
+  <h1>I'm<br><span class="org">Sorry</span></h1>
+  <div class="name-line" id="heroName">please forgive me</div>
+  <p class="sub" id="heroMsg" style="margin-inline:auto">I know I hurt you, and I am truly sorry. You matter more to me than my ego.</p>
+  <img class="photo" id="photo" alt="" style="margin-top:28px">
+  <p class="wishmsg" id="wishMsg">Will you forgive me?</p>
+  <div class="cta" style="justify-content:center">
+    <button class="big" id="yesBtn">Yes, forgiven ❤️</button>
+    <button class="ghost runaway" id="noBtn">No</button>
+  </div>
+</header>
+
+<section id="make" class="reveal">
+  <div class="kicker">✦ Create yours</div>
+  <h2>Make a wish link</h2>
+  <p class="lead">Fill this in and get a personal link for the birthday person. Send it on WhatsApp — name, message, photo and date travel inside the link. No account, no database.</p>
+  <form id="maker">
+    <div class="row">
+      <div><label>Person's name<input id="fName" placeholder="e.g. Ahmed" required></label></div>
+      <div><label>Birthday date<input id="fDate" type="date"></label></div>
+    </div>
+    <div><label>Your message<textarea id="fMsg" rows="3" placeholder="Write something from the heart..."></textarea></label></div>
+    <div><label>Photo URL (optional)<input id="fPhoto" placeholder="https://..."></label></div>
+    <button class="big" type="submit" style="justify-self:start">Generate new link ✨</button>
+    <div class="linkbox" id="linkBox">
+      <input id="outLink" readonly>
+      <button type="button" class="pill solid" id="copyBtn">Copy</button>
+    </div>
+  </form>
+</section>
+
+<footer><span>Made with ❤️ for a special day</span><span id="footName">Sorry</span></footer>
+<div class="musicbar" id="musicBar">
+  <div class="eq"><i></i><i></i><i></i><i></i></div>
+  <span id="trackName">Birthday song</span>
+  <button id="playBtn" aria-label="Play or pause music">▶</button>
+</div>
+<input type="file" id="songFile" accept="audio/*" hidden>
+<script src="js/confetti.js"></script>
+<script src="js/music.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
